@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html class="scroll-smooth">
+  <head>
+    <title><%= content_for(:title) || "Portofolio Heru Oktafian" %></title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <%= csrf_meta_tags %>
+    <%= csp_meta_tag %>
+
+    <%= yield :head %>
+
+    <%# 
+      Baris di bawah ini adalah kunci utamanya. 
+      Kita hanya memanggil "tailwind" agar Rails mengambil file yang sudah matang di-build.
+    %>
+    <%= stylesheet_link_tag "tailwind", "data-turbo-track": "reload" %>
+    
+    <%= javascript_importmap_tags %>
+  </head>
+
+  <body class="bg-gray-50 text-gray-900 font-sans antialiased">
+    <%= yield %>
+  </body>
+</html>

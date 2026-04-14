@@ -1,0 +1,277 @@
+<nav class="bg-white/90 backdrop-blur-md shadow-sm fixed w-full z-50 top-0 transition-all duration-300">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between h-20 items-center">
+      <div class="flex-shrink-0 flex items-center gap-3 group cursor-pointer">
+        <%= image_tag 'navbar/logo.svg', class: "h-10 w-auto group-hover:scale-110 transition-transform duration-300", alt: "Logo Heru" rescue nil %>
+        <span class="font-bold text-2xl text-blue-600 group-hover:text-blue-700 transition-colors duration-300">Heru <span class="text-orange-500">Oktafian</span></span>
+      </div>
+      <div class="hidden md:flex space-x-8 text-sm font-medium text-blue-800">
+        <a href="#" class="hover:text-orange-500 hover:-translate-y-1 transition-all duration-300">Beranda</a>
+        <a href="#tentang" class="hover:text-orange-500 hover:-translate-y-1 transition-all duration-300">Tentang</a>
+        <a href="#keahlian" class="hover:text-orange-500 hover:-translate-y-1 transition-all duration-300">Keahlian</a>
+        <a href="#portfolio" class="hover:text-orange-500 hover:-translate-y-1 transition-all duration-300">Portfolio</a>
+        <a href="#kontak" class="hover:text-orange-500 hover:-translate-y-1 transition-all duration-300">Kontak</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<section id="beranda" class="relative bg-blue-600 pt-32 pb-20 lg:pt-40 lg:pb-28 overflow-hidden">
+  <div class="absolute top-0 right-0 w-1/2 h-full bg-orange-400 transition-transform duration-1000 ease-out hover:scale-105" style="clip-path: polygon(25% 0, 100% 0, 100% 100%, 0% 100%);"></div>
+  
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+    <div class="flex flex-col-reverse lg:flex-row items-center">
+      <div class="lg:w-1/2 text-white mt-10 lg:mt-0 pr-0 lg:pr-10">
+        <h1 class="text-4xl md:text-5xl font-bold leading-tight mb-4">
+          Full Stack Developer &<br>
+          <span class="text-orange-400">UI/UX Designer</span>
+        </h1>
+        <p class="text-lg mb-8 text-blue-100 max-w-lg">
+          Saya adalah Heru Oktafian, seorang Full Stack Developer dengan keahlian Backend (Golang), Frontend (React), Mobile (Flutter), dan UI/UX Design. Siap membantu mewujudkan solusi digital terbaik untuk bisnis Anda.
+        </p>
+        <div class="flex gap-4">
+          <a href="#portfolio" class="px-6 py-3 bg-white text-blue-600 font-semibold rounded-full hover:bg-orange-500 hover:text-white hover:shadow-lg hover:scale-105 active:scale-95 transition-all duration-300">Lihat Portfolio</a>
+          <a href="#kontak" class="px-6 py-3 border-2 border-white text-white font-semibold rounded-full hover:bg-white hover:text-blue-600 hover:shadow-lg hover:scale-105 active:scale-95 transition-all duration-300">Hubungi Saya</a>
+        </div>
+      </div>
+      <div class="lg:w-1/2 flex justify-center lg:justify-end">
+        <div class="relative w-64 h-64 md:w-80 md:h-80 lg:w-96 lg:h-96 rounded-full p-2 bg-white/20 backdrop-blur-sm shadow-2xl hover:scale-105 transition-transform duration-500 ease-out group">
+          <%= image_tag 'hero/heru-profile.png', class: "w-full h-full object-cover rounded-full border-4 border-white object-top group-hover:border-orange-400 transition-colors duration-500", alt: "Heru Oktafian" rescue nil %>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="tentang" class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <h2 class="text-3xl font-bold text-blue-600 mb-4 hover:scale-105 transition-transform inline-block">Tentang <span class="text-orange-500">Saya</span></h2>
+    <p class="text-gray-600 max-w-3xl mx-auto mb-16 text-lg">
+      Saya adalah Full Stack Developer dengan pengalaman luas dalam berbagai teknologi modern. Sebagai Freelance Professional, saya telah membantu banyak klien mewujudkan visi digital mereka.
+    </p>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="bg-blue-600 rounded-xl p-8 text-white shadow-lg hover:-translate-y-3 hover:shadow-2xl hover:bg-blue-700 transition-all duration-300 cursor-pointer group">
+        <div class="bg-orange-400 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:rotate-12 transition-transform duration-300">
+          <%= image_tag 'services/ic-backend.svg', class: "w-8 h-8" rescue nil %>
+        </div>
+        <h3 class="text-xl font-bold mb-3">Backend Development</h3>
+        <p class="text-sm text-blue-100">Golang & Ruby on Rails untuk sistem yang robust dan scalable.</p>
+      </div>
+
+      <div class="bg-orange-500 rounded-xl p-8 text-white shadow-lg hover:-translate-y-3 hover:shadow-2xl hover:bg-orange-600 transition-all duration-300 cursor-pointer group">
+        <div class="bg-white text-blue-600 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:rotate-12 transition-transform duration-300">
+          <%= image_tag 'services/ic-frontend.svg', class: "w-8 h-8" rescue nil %>
+        </div>
+        <h3 class="text-xl font-bold mb-3">Frontend Development</h3>
+        <p class="text-sm text-orange-100">React & VueJS dengan Tailwind CSS untuk UI yang modern.</p>
+      </div>
+
+      <div class="bg-blue-500 rounded-xl p-8 text-white shadow-lg hover:-translate-y-3 hover:shadow-2xl hover:bg-blue-600 transition-all duration-300 cursor-pointer group">
+        <div class="bg-white text-blue-500 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:rotate-12 transition-transform duration-300">
+          <%= image_tag 'services/ic-mobile.svg', class: "w-8 h-8" rescue nil %>
+        </div>
+        <h3 class="text-xl font-bold mb-3">Mobile Development</h3>
+        <p class="text-sm text-blue-100">Flutter untuk aplikasi mobile cross-platform yang performant.</p>
+      </div>
+
+      <div class="bg-blue-700 rounded-xl p-8 text-white shadow-lg hover:-translate-y-3 hover:shadow-2xl hover:bg-blue-800 transition-all duration-300 cursor-pointer group">
+        <div class="bg-orange-400 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:rotate-12 transition-transform duration-300">
+          <%= image_tag 'services/ic-uiux.svg', class: "w-8 h-8" rescue nil %>
+        </div>
+        <h3 class="text-xl font-bold mb-3">UI/UX Design</h3>
+        <p class="text-sm text-blue-100">Desain interface yang user-friendly dan pengalaman yang optimal.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="keahlian" class="py-16 bg-gray-50 overflow-hidden">
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16">
+      <h2 class="text-3xl font-bold text-orange-500 mb-2 hover:scale-105 transition-transform inline-block">Keahlian <span class="text-blue-600">Teknis</span></h2>
+      <p class="text-gray-600">Teknologi dan framework yang saya kuasai</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+      <div class="space-y-6">
+        <h3 class="text-xl font-bold mb-6 text-gray-800 border-l-4 border-blue-600 pl-3">Backend & Database</h3>
+        
+        <div class="group cursor-default">
+          <div class="flex justify-between mb-1"><span class="text-sm font-semibold text-gray-700 group-hover:text-blue-600 transition-colors">Golang</span><span class="text-sm font-semibold text-gray-700">95%</span></div>
+          <div class="w-full bg-gray-200 rounded-full h-2.5 overflow-hidden">
+            <div class="bg-blue-600 h-2.5 rounded-full w-[95%] group-hover:bg-orange-500 transition-all duration-500 ease-out"></div>
+          </div>
+        </div>
+        
+        <div class="group cursor-default">
+          <div class="flex justify-between mb-1"><span class="text-sm font-semibold text-gray-700 group-hover:text-blue-600 transition-colors">Ruby on Rails</span><span class="text-sm font-semibold text-gray-700">90%</span></div>
+          <div class="w-full bg-gray-200 rounded-full h-2.5 overflow-hidden">
+            <div class="bg-blue-600 h-2.5 rounded-full w-[90%] group-hover:bg-orange-500 transition-all duration-500 ease-out"></div>
+          </div>
+        </div>
+
+        <div class="group cursor-default">
+          <div class="flex justify-between mb-1"><span class="text-sm font-semibold text-gray-700 group-hover:text-blue-600 transition-colors">PostgreSQL & MySQL</span><span class="text-sm font-semibold text-gray-700">88%</span></div>
+          <div class="w-full bg-gray-200 rounded-full h-2.5 overflow-hidden">
+            <div class="bg-blue-600 h-2.5 rounded-full w-[88%] group-hover:bg-orange-500 transition-all duration-500 ease-out"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="space-y-6">
+        <h3 class="text-xl font-bold mb-6 text-gray-800 border-l-4 border-orange-500 pl-3">Frontend & Mobile</h3>
+        
+        <div class="group cursor-default">
+          <div class="flex justify-between mb-1"><span class="text-sm font-semibold text-gray-700 group-hover:text-orange-500 transition-colors">React & NextJS</span><span class="text-sm font-semibold text-gray-700">85%</span></div>
+          <div class="w-full bg-gray-200 rounded-full h-2.5 overflow-hidden">
+            <div class="bg-blue-500 h-2.5 rounded-full w-[85%] group-hover:bg-blue-700 transition-all duration-500 ease-out"></div>
+          </div>
+        </div>
+        
+        <div class="group cursor-default">
+          <div class="flex justify-between mb-1"><span class="text-sm font-semibold text-gray-700 group-hover:text-orange-500 transition-colors">Flutter</span><span class="text-sm font-semibold text-gray-700">85%</span></div>
+          <div class="w-full bg-gray-200 rounded-full h-2.5 overflow-hidden">
+            <div class="bg-blue-500 h-2.5 rounded-full w-[85%] group-hover:bg-blue-700 transition-all duration-500 ease-out"></div>
+          </div>
+        </div>
+
+        <div class="group cursor-default">
+          <div class="flex justify-between mb-1"><span class="text-sm font-semibold text-gray-700 group-hover:text-orange-500 transition-colors">Tailwind CSS</span><span class="text-sm font-semibold text-gray-700">90%</span></div>
+          <div class="w-full bg-gray-200 rounded-full h-2.5 overflow-hidden">
+            <div class="bg-blue-500 h-2.5 rounded-full w-[90%] group-hover:bg-blue-700 transition-all duration-500 ease-out"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="py-12 bg-white">
+  <div class="max-w-4xl mx-auto px-4 text-center">
+    <h3 class="text-2xl font-bold mb-8 text-gray-800">Tools & Technologies</h3>
+    <div class="flex flex-wrap justify-center gap-4">
+      <div class="bg-orange-400 hover:bg-blue-600 w-24 h-24 rounded-xl flex flex-col items-center justify-center text-white shadow-md hover:shadow-xl hover:-translate-y-2 hover:rotate-3 transition-all duration-300 cursor-pointer group">
+        <%= image_tag 'tech-stack/logo-golang.svg', class: "w-10 h-10 mb-1 group-hover:scale-110 transition-transform" rescue nil %>
+        <span class="text-xs font-semibold">Golang</span>
+      </div>
+      <div class="bg-orange-500 hover:bg-blue-600 w-24 h-24 rounded-xl flex flex-col items-center justify-center text-white shadow-md hover:shadow-xl hover:-translate-y-2 hover:rotate-3 transition-all duration-300 cursor-pointer group">
+        <%= image_tag 'tech-stack/logo-ruby.svg', class: "w-10 h-10 mb-1 group-hover:scale-110 transition-transform" rescue nil %>
+        <span class="text-xs font-semibold">Ruby</span>
+      </div>
+      <div class="bg-orange-400 hover:bg-blue-600 w-24 h-24 rounded-xl flex flex-col items-center justify-center text-white shadow-md hover:shadow-xl hover:-translate-y-2 hover:rotate-3 transition-all duration-300 cursor-pointer group">
+        <%= image_tag 'tech-stack/logo-react.svg', class: "w-10 h-10 mb-1 group-hover:scale-110 transition-transform" rescue nil %>
+        <span class="text-xs font-semibold">React</span>
+      </div>
+      <div class="bg-orange-500 hover:bg-blue-600 w-24 h-24 rounded-xl flex flex-col items-center justify-center text-white shadow-md hover:shadow-xl hover:-translate-y-2 hover:rotate-3 transition-all duration-300 cursor-pointer group">
+        <%= image_tag 'tech-stack/logo-flutter.svg', class: "w-10 h-10 mb-1 group-hover:scale-110 transition-transform" rescue nil %>
+        <span class="text-xs font-semibold">Flutter</span>
+      </div>
+      <div class="bg-orange-400 hover:bg-blue-600 w-24 h-24 rounded-xl flex flex-col items-center justify-center text-white shadow-md hover:shadow-xl hover:-translate-y-2 hover:rotate-3 transition-all duration-300 cursor-pointer group">
+        <%= image_tag 'tech-stack/logo-figma.svg', class: "w-10 h-10 mb-1 group-hover:scale-110 transition-transform" rescue nil %>
+        <span class="text-xs font-semibold">Figma</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="portfolio" class="py-20 bg-orange-400">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16 text-white">
+      <h2 class="text-4xl font-bold mb-2">Portfolio Saya</h2>
+      <p class="text-orange-100">Ada beberapa project terbaik yang saya kerjakan</p>
+    </div>
+
+    <div class="space-y-12">
+      <div class="bg-white rounded-2xl overflow-hidden shadow-xl flex flex-col md:flex-row hover:shadow-2xl hover:-translate-y-2 transition-all duration-500 group">
+        <div class="md:w-5/12 p-8 flex items-center justify-center bg-gray-100 overflow-hidden">
+          <%= image_tag 'portfolio/port-pos.png', class: "w-full rounded-lg shadow-sm group-hover:scale-110 transition-transform duration-700 ease-in-out" rescue nil %>
+        </div>
+        <div class="md:w-7/12 p-8 flex flex-col justify-center relative">
+          <h3 class="text-2xl font-bold text-blue-600 mb-4 group-hover:text-orange-500 transition-colors duration-300">Retail Point of Sale</h3>
+          <p class="text-gray-600 mb-6 text-sm leading-relaxed">
+            Viretail ini adalah program kasir berbasis web yang dibangun dengan NextJS dan Golang, dilengkapi dengan fitur inventory management, dan dashboard admin yang powerful.
+          </p>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1 bg-blue-100 text-blue-600 hover:bg-blue-600 hover:text-white transition-colors cursor-pointer text-xs font-bold rounded-full">NextJS</span>
+            <span class="px-3 py-1 bg-blue-100 text-blue-600 hover:bg-blue-600 hover:text-white transition-colors cursor-pointer text-xs font-bold rounded-full">Golang</span>
+            <span class="px-3 py-1 bg-blue-100 text-blue-600 hover:bg-blue-600 hover:text-white transition-colors cursor-pointer text-xs font-bold rounded-full">PostgreSQL</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl overflow-hidden shadow-xl flex flex-col md:flex-row-reverse hover:shadow-2xl hover:-translate-y-2 transition-all duration-500 group">
+        <div class="md:w-5/12 p-8 flex items-center justify-center bg-gray-100 overflow-hidden">
+          <%= image_tag 'portfolio/port-pharmacy.png', class: "w-full rounded-lg shadow-sm group-hover:scale-110 transition-transform duration-700 ease-in-out" rescue nil %>
+        </div>
+        <div class="md:w-7/12 p-8 flex flex-col justify-center">
+          <h3 class="text-2xl font-bold text-blue-600 mb-4 group-hover:text-orange-500 transition-colors duration-300">Pharmacy Mobile Apps</h3>
+          <p class="text-gray-600 mb-6 text-sm leading-relaxed">
+            Aplikasi mobile manajemen Apotek dengan tampilan yang user-friendly dan fitur lengkap yang memungkinkan pengguna untuk mengelola inventaris dan memproses transaksi.
+          </p>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1 bg-blue-100 text-blue-600 hover:bg-blue-600 hover:text-white transition-colors cursor-pointer text-xs font-bold rounded-full">Flutter</span>
+            <span class="px-3 py-1 bg-blue-100 text-blue-600 hover:bg-blue-600 hover:text-white transition-colors cursor-pointer text-xs font-bold rounded-full">Golang</span>
+            <span class="px-3 py-1 bg-blue-100 text-blue-600 hover:bg-blue-600 hover:text-white transition-colors cursor-pointer text-xs font-bold rounded-full">Firebase</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="kontak" class="py-20 bg-blue-600">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16 text-white">
+      <h2 class="text-4xl font-bold mb-4 text-orange-400">Mari Berkolaborasi</h2>
+      <p class="text-blue-100 text-lg">Punya project menarik? Mari diskusikan bagaimana saya bisa membantu mewujudkan visi digital Anda!</p>
+    </div>
+
+    <div class="flex flex-col lg:flex-row gap-12">
+      <div class="lg:w-1/2 text-white">
+        <h3 class="text-3xl font-bold mb-8 text-orange-400">Hubungi Saya</h3>
+        <div class="space-y-6">
+          <div class="flex items-center gap-4 group cursor-pointer hover:translate-x-2 transition-transform duration-300">
+            <div class="w-12 h-12 bg-blue-500 group-hover:bg-orange-500 transition-colors duration-300 rounded-full flex items-center justify-center"><%= image_tag 'socials/ic-email.svg', class:"w-6 h-6 group-hover:scale-110 transition-transform" rescue nil %></div>
+            <div><p class="font-bold text-lg group-hover:text-orange-300 transition-colors">Email</p><p class="text-blue-200">heru@heruoktafian.com</p></div>
+          </div>
+          <div class="flex items-center gap-4 group cursor-pointer hover:translate-x-2 transition-transform duration-300">
+            <div class="w-12 h-12 bg-blue-500 group-hover:bg-orange-500 transition-colors duration-300 rounded-full flex items-center justify-center"><%= image_tag 'socials/ic-whatsapp.svg', class:"w-6 h-6 group-hover:scale-110 transition-transform" rescue nil %></div>
+            <div><p class="font-bold text-lg group-hover:text-orange-300 transition-colors">WhatsApp</p><p class="text-blue-200">+62 812-3456-7890</p></div>
+          </div>
+          <div class="flex items-center gap-4 group cursor-pointer hover:translate-x-2 transition-transform duration-300">
+            <div class="w-12 h-12 bg-blue-500 group-hover:bg-orange-500 transition-colors duration-300 rounded-full flex items-center justify-center"><%= image_tag 'socials/ic-location.svg', class:"w-6 h-6 group-hover:scale-110 transition-transform" rescue nil %></div>
+            <div><p class="font-bold text-lg group-hover:text-orange-300 transition-colors">Lokasi</p><p class="text-blue-200">Singosari - Malang</p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:w-1/2">
+        <div class="bg-blue-500/50 p-8 rounded-2xl backdrop-blur-sm border border-blue-400 hover:border-orange-400 hover:bg-blue-600/60 transition-all duration-300 shadow-lg">
+          <form class="space-y-4">
+            <div>
+              <label class="block text-white mb-2 text-sm">Nama</label>
+              <input type="text" class="w-full px-4 py-3 rounded-lg bg-blue-600/50 border border-blue-400 text-white placeholder-blue-300 focus:outline-none focus:border-orange-400 focus:ring-2 focus:ring-orange-400/50 transition-all duration-300" placeholder="Nama Anda">
+            </div>
+            <div>
+              <label class="block text-white mb-2 text-sm">Email</label>
+              <input type="email" class="w-full px-4 py-3 rounded-lg bg-blue-600/50 border border-blue-400 text-white placeholder-blue-300 focus:outline-none focus:border-orange-400 focus:ring-2 focus:ring-orange-400/50 transition-all duration-300" placeholder="email@anda.com">
+            </div>
+            <div>
+              <label class="block text-white mb-2 text-sm">Pesan</label>
+              <textarea rows="4" class="w-full px-4 py-3 rounded-lg bg-blue-600/50 border border-blue-400 text-white placeholder-blue-300 focus:outline-none focus:border-orange-400 focus:ring-2 focus:ring-orange-400/50 transition-all duration-300" placeholder="Tuliskan pesan Anda di sini..."></textarea>
+            </div>
+            <button type="button" class="w-full bg-white text-blue-600 font-bold py-3 px-4 rounded-lg hover:bg-orange-500 hover:text-white active:scale-95 transition-all duration-300 shadow-lg hover:shadow-orange-500/50">Kirim Pesan</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-white py-8 border-t border-gray-200">
+  <div class="max-w-6xl mx-auto px-4 text-center">
+    <p class="text-blue-600 font-bold hover:text-orange-500 transition-colors duration-300 cursor-pointer inline-block">2026 Heru Oktafian. Dibuat dengan sepenuh hati untuk menciptakan solusi digital terbaik.</p>
+    <p class="text-gray-500 text-sm mt-2">Full Stack Developer | Freelance Profesional | <a href="#" class="hover:text-blue-600 hover:underline transition-colors">www.heruoktafian.com</a></p>
+  </div>
+</footer>
